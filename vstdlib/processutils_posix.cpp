@@ -333,3 +333,4 @@ private:
 
 static CPosixProcessUtils s_PosixProcessUtils;
 EXPOSE_SINGLE_INTERFACE_GLOBALVAR(CPosixProcessUtils, IProcessUtils, PROCESS_UTILS_INTERFACE_VERSION, s_PosixProcessUtils);
+EXPOSE_SINGLE_INTERFACE_GLOBALVAR(CPosixProcessUtils, IProcessUtils, PROCESS_UTILS_INTERFACE_VERSION_LEGACY, s_PosixProcessUtils);
