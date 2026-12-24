@@ -130,6 +130,7 @@ $Project "vstdlib"
 		$File	"KeyValuesSystem.cpp"
 		$File	"osversion.cpp"
 		$File	"processutils.cpp"			[$WINDOWS]
+		$File	"processutils_posix.cpp"	[$POSIX]
 		$File	"random.cpp"
 		$File	"vcover.cpp"
 	}
