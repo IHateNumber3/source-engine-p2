@@ -14,6 +14,7 @@
 #include <fcntl.h>
 #include <signal.h>
 #include <string>
+#include <string.h>
 #include <vector>
 #include <sys/ioctl.h>
 #include <sys/types.h>
