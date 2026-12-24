@@ -76,6 +76,7 @@ private:
 //-----------------------------------------------------------------------------
 static CProcessUtils s_ProcessUtils;
 EXPOSE_SINGLE_INTERFACE_GLOBALVAR( CProcessUtils, IProcessUtils, PROCESS_UTILS_INTERFACE_VERSION, s_ProcessUtils );
+EXPOSE_SINGLE_INTERFACE_GLOBALVAR( CProcessUtils, IProcessUtils, PROCESS_UTILS_INTERFACE_VERSION_LEGACY, s_ProcessUtils );
 
 
 //-----------------------------------------------------------------------------
