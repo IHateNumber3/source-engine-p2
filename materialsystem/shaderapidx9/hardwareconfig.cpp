@@ -853,6 +853,11 @@ int CHardwareConfig::GetShadowFilterMode() const
 #ifdef DX_TO_GL_ABSTRACTION
 	if ( !m_Caps.m_bSupportsShadowDepthTextures )
 		return 0;
+
+	// The GL abstraction uses ordinary depth textures rather than the
+	// vendor-specific NV hardware-PCF path. Sample the depth values and
+	// compare them in the flashlight shader instead.
+	return ATI_NOPCF;
 #else	
 	if ( !m_Caps.m_bSupportsShadowDepthTextures || !ShaderUtil()->GetConfig().ShadowDepthTexture() )
 		return 0;
