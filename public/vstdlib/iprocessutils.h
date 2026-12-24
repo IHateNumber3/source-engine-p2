@@ -29,6 +29,7 @@ enum
 // Interface version
 //-----------------------------------------------------------------------------
 #define PROCESS_UTILS_INTERFACE_VERSION "VProcessUtils002"
+#define PROCESS_UTILS_INTERFACE_VERSION_LEGACY "VProcessUtils001"
 
 
 //-----------------------------------------------------------------------------
